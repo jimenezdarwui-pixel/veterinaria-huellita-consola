@@ -1,0 +1,81 @@
+css
+
+        body {
+            background-color: #f2f8ff;
+            font-family: Arial, sans-serif;
+        }
+
+        .navbar {
+            background-color: #0879c9;
+        }
+
+        .navbar-brand {
+            font-weight: bold;
+        }
+
+        .inicio {
+            background-color: #dceeff;
+            padding: 60px 20px;
+            border-radius: 20px;
+        }
+
+        .inicio img {
+            width: 100%;
+            max-width: 450px;
+            border-radius: 20px;
+        }
+
+        h2 {
+            color: #0879c9;
+            font-weight: bold;
+        }
+
+        .card {
+            border: none;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px #d5dce5;
+            height: 100%;
+            overflow: hidden;
+        }
+
+        .card img {
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .precio {
+            color: #0879c9;
+            font-size: 23px;
+            font-weight: bold;
+        }
+
+        .promocion {
+            background-color: #fff0d9;
+            border: 2px dashed #f0a000;
+            border-radius: 15px;
+            padding: 20px;
+            height: 100%;
+        }
+
+        .oferta {
+            color: #e65b00;
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        .paquete {
+            background-color: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px #d5dce5;
+        }
+
+        footer {
+            background-color: #0879c9;
+        }
+
+        section {
+            scroll-margin-top: 80px;
+        }
+
+    
